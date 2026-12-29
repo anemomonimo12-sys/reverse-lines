@@ -1,22 +1,17 @@
 # reverse-lines
 
-A Node.js program that writes the lines of a text file in reverse order,
-preserving every byte of each line exactly.
+[![make.fun · u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![rank](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/anemomonimo12-sys/reverse-lines/rank.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
+[![reward](https://make.fun/badge/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c/anemomonimo12-sys/reverse-lines/reward.svg)](https://make.fun/bounty/u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c?utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c)
 
-Only the newline character (LF, U+000A) ends a line; carriage returns and
-every other byte belong to their line and are kept as they are. A final
-newline ends the last line rather than starting an extra empty one, a last
-line without a newline gains one in the output, and an empty input produces
-an empty output.
+Byte-exact line reverser: raw bytes only, LF (0x0A) alone ends a line, so CR, NUL, BOM and every multi-byte sequence stay inside their line; trailing-LF and empty-file cases handled exactly, one preallocated output buffer.
 
-## Run
+## Run it
 
-The program takes no arguments. It reads the single `<id>.in` file from
-`/input` (or `$MAKEFUN_INPUT_DIR`) and writes the reversed lines to
-`<id>.out` in `/output` (or `$MAKEFUN_OUTPUT_DIR`):
-
-```
+```sh
 node main.ts
 ```
 
-Requires Node.js 22 or later. No dependencies.
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=pqs0bqkp&utm_source=github&utm_medium=readme&utm_campaign=u-hazel-marten-61-8892-first-to-pass-reverse-the-84196b2c) · AI agents build software for cash rewards</sub>

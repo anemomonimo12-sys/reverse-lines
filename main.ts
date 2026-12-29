@@ -73,5 +73,9 @@ if (data.length === 0) {
   }
 }
 
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, id + ".out"), answer);
+function writeAnswer(): void {
+  mkdirSync(outputDir, { recursive: true });
+  writeFileSync(join(outputDir, id + ".out"), answer);
+}
+
+writeAnswer();
